@@ -1,0 +1,22 @@
+// Found by a search over random arrangements, easiest first. The number is the fewest moves.
+export const LEVELS = [
+  [2, '......D.FF..DAA..E..BBGECCH.GE..H...'],
+  [3, 'C.GG..C...E..AA.EF..DD.FH.....H.BBB.'],
+  [4, '.GG....DDDE.BAAFEHB..FEH.....H.CC...'],
+  [5, '.GG.F.....F.AA..FHDC.EEHDC..BB.C....'],
+  [6, '.....E..BBBEAAFC.E..FC..GG..DD..HH..'],
+  [7, '..CC....HEF.AAHEF...HB...GGB....DD..'],
+  [8, '.HG....HGEE.AAG......FII.BBFD.CCC.D.'],
+  [9, '....IE...JIEHAAJ.EHBBBGG..FFCC...DDD'],
+  [10, '...L...EELC.I.AAC.IKK.C.HGBBDDHGJJFF'],
+  [11, 'K.D...K.DJ.EAADJHE.LLLHFBCC..FB.GGII'],
+  [12, 'LFEEDHLF.KDHAA.KD....BJJG..B..GCCII.'],
+  [13, 'BBB..G....DGE.AADGECKKIIECHF...CHFJJ'],
+  [14, '.DD..G..H.KGAAHIK.FFFIK.LJ..BBLJCCEE'],
+  [15, '.HH...EE..DG.IAADG.I.KD.CLLKFFCBB.JJ'],
+  [16, '..GGDK.BB.DKL.AADEL.HIIEFCHMJJFC.M..'],
+  [17, 'MJDII.MJD.KHG.AAKHGFFEEH.LB....LBCCC'],
+  [19, '.EKKFF.ED.GJAAD.GJCII.GJC..HHH..BBB.'],
+  [22, 'J.DDDLJ.KBILAAKBI...FBEE..F..GCC.HHG'],
+  [25, '.DDDE.C..GEHCAAGJH...BJ...IBFF..I...'],
+];
